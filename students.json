@@ -1,0 +1,37 @@
+[
+    {
+        "name": "mike",
+        "roll": 2,
+        "marks": 98
+    },
+    {
+        "name": "tony",
+        "roll": 3,
+        "marks": 98
+    },
+    {
+        "name": "jonathan",
+        "roll": 10,
+        "marks": 88
+    },
+    {
+        "name": "steve",
+        "roll": 15,
+        "marks": 55
+    },
+    {
+        "name": "bruce",
+        "roll": 26,
+        "marks": 89
+    },
+    {
+        "name": "bilal",
+        "roll": 1,
+        "marks": 99
+    },
+    {
+        "name": "harry",
+        "roll": 20,
+        "marks": 58
+    }
+]
